@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.main-container {
+  border: 1px solid gray;
+  background: white;
+  max-width: 700px;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.main-container:hover {
+  transform: translateY(-10px);
+}
+
+.main-heading {
+  font-size: 32px;
+  color: black;
+  margin-bottom: 20px;
+}
+
+.intro p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: black;
+  margin-bottom: 20px;
+}
+
+.intro span {
+  color: #0077ff;
+  font-weight: bold;
+}
+
+.thanks {
+  display: block;
+  margin-top: 10px;
+}
+
+.skillsHeading {
+  margin: 20px 0 10px 0;
+  color: black;
+}
+
+.skills-list {
+  list-style: none;
+  padding: 0;
+}
+
+.skills-list li {
+  background: blue;
+  width: 50%;
+  color: white;
+  margin: 10px auto;
+  padding: 8px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.skills-list li:hover {
+  background: navy;
+  transform: scale(1.05);
+}
+
+.profile-image {
+  width: 200px;
+  margin-top: 15px;
+  border-radius: 10px;
+}
+
+.footer {
+  margin-top: 25px;
+  font-size: 14px;
+  color: gray;
+}
+
+@media (max-width: 600px) {
+  .main-container {
+    width: 100%;
+    padding: 20px;
+    border: none;
+  }
+.main-container:hover {
+  transform:none;
+}
+
+  .main-heading {
+    font-size: 24px;
+  }
+}
